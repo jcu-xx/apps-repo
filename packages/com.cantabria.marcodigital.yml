@@ -1,0 +1,9 @@
+title: Marco Digital Cantabria
+iconUri: https://githubusercontent.com
+manifestUrl: https://github.com
+category: multimedia
+pool: main
+description: |
+  Aplicación web ligera pensada para convertir un televisor LG webOS en un marco digital continuo con rotación de fotografías (modo iframe o visor local HTTP/JSON) y reproducción de música aleatoria.
+
+  ![Vista previa](https://githubusercontent.com)
